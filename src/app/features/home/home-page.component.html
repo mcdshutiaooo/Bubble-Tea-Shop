@@ -1,0 +1,38 @@
+<section class="hero selection:bg-matcha selection:text-ink">
+  <div class="hero__content">
+    <p class="eyebrow">Interactive drink studio</p>
+    <h1>Design a bubble tea experience that feels alive.</h1>
+    <p class="hero__copy">
+      A modern Angular foundation for playful flavor builders, animated previews, and custom UI moments.
+    </p>
+
+    <div class="hero__actions">
+      <a class="button button--primary" href="#starter">Explore starter UI</a>
+      <a class="button button--secondary" href="https://angular.dev" target="_blank" rel="noreferrer">Angular docs</a>
+    </div>
+  </div>
+
+  <div class="drink-preview" aria-label="Bubble tea preview">
+    <div class="drink-preview__cup">
+      <span class="tea"></span>
+      <span class="foam"></span>
+      <span class="pearl pearl--one"></span>
+      <span class="pearl pearl--two"></span>
+      <span class="pearl pearl--three"></span>
+      <span class="straw"></span>
+    </div>
+  </div>
+</section>
+
+<section class="starter" id="starter">
+  <div class="section-heading">
+    <p class="eyebrow">Clean architecture</p>
+    <h2>Ready for feature growth.</h2>
+  </div>
+
+  <div class="option-grid">
+    @for (option of options; track option.name) {
+      <app-option-card [option]="option" />
+    }
+  </div>
+</section>
